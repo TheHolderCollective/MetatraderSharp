@@ -69,8 +69,8 @@ For complete examples on how to use the library please consult: [MetatraderSharp
 ## Usage Requirements
 
 Successful usage of the MetatraderSharp library requires:
-- Metatrader 4/Metratrader 5 to be installed 
-- a version of the MTsocketAPI installed in your Metatrader
+- MetaTrader 4/MetaTrader 5 to be installed 
+- a version of the MTsocketAPI installed in your MetaTrader
 
 The MT4/MT5 client should be instantiated with the port number which matches the http port used by the MTsocketAPI in the terminal. The default client uses port 81 to match the default settings of the MTsocketAPI.
 
